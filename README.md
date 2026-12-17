@@ -1,9 +1,8 @@
-# Scroll No More 🎬📱
+# Scroll No More 🎬
 
 A heartwarming and comedic 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
 
 > *"Because sometimes the things that matter most are right in front of us."*
-<img width="1878" height="868" alt="image" src="https://github.com/user-attachments/assets/a00039da-9800-4d65-abdb-783ed1a5fc5d" />
 
 ---
 
@@ -14,26 +13,10 @@ A heartwarming and comedic 3D animated short film created in **Blender** that ex
 
 ---
 
-## 🖼️ Preview & Screenshots
-<!-- Upload your screenshots or short GIFs to an `assets/` folder in this repo and replace the filenames below -->
-
-| Bedroom Scene | Forest & Pond Reunion |
-| :---: | :---: |
-| ![Scene 1](./assets/scene1.png) | ![Scene 6](./assets/scene6.png) |
-
----
-
 ## 📖 Introduction
 **"Scroll No More"** follows **Emil**, a 12-year-old boy so absorbed in his smartphone that he ignores the vibrant world around him—and most importantly, his loyal dog, **Buddy**. Trapped in a "digital bubble," Emil fails to notice his companion slipping away out of neglect. The sudden realization of this loss shatters his screen-induced trance, sparking a frantic search that forces him to finally engage with the physical world to find his best friend.
 
 Inspired by the modern phenomenon of *doomscrolling*, this story uses lighthearted humor and emotional stakes to deliver a simple reminder: while technology can be captivating, the most meaningful connections aren't found on a screen—they are found in a wag of a tail, a shared meal, and the presence of those we care about.
-
----
-
-## 💡 Motivation & SDG Alignment
-Excessive screen time frequently interrupts and damages face-to-face social interactions. In an era of peak digital connectivity, many people are ironically becoming more isolated from their families and surroundings. By using a dog as the secondary protagonist, the animation highlights a quiet kind of neglect—pets cannot verbally express their loneliness, making the emotional payoff of the reunion more poignant.
-
-This project aligns with **Sustainable Development Goal (SDG) 3: Good Health and Well-being**, focusing on mental health and social balance in the digital age.
 
 ---
 
