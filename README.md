@@ -3,8 +3,10 @@
 A heartwarming and comedic 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
 
 > *"Because sometimes the things that matter most are right in front of us."*
-<img width="1143" height="642" alt="image" src="https://github.com/user-attachments/assets/05b46ac1-54b7-428d-a59e-57837410780f" />
-<img width="1073" height="590" alt="image" src="https://github.com/user-attachments/assets/d44468f2-f23d-49cb-99e7-57fcbe762bad" />
+
+https://github.com/user-attachments/assets/7346efa4-0754-4bd0-98f8-84824214841c
+
+
 
 ---
 
@@ -21,6 +23,46 @@ A heartwarming and comedic 3D animated short film created in **Blender** that ex
 Inspired by the modern phenomenon of *doomscrolling*, this story uses lighthearted humor and emotional stakes to deliver a simple reminder: while technology can be captivating, the most meaningful connections aren't found on a screen—they are found in a wag of a tail, a shared meal, and the presence of those we care about.
 
 ---
+
+## 🖼️ More Screenshots
+
+<details>
+<summary><b>Click to view more scenes</b></summary>
+<br />
+
+<p align="center"><b>Scene 1</b> (left) &nbsp;•&nbsp; <b>Scene 2</b> (right)</p>
+<p align="center">
+  <img alt="Scene 1" src="https://github.com/user-attachments/assets/40b45933-78a8-4fcc-9a71-328888da14c7" width="48%" />
+  &nbsp;
+  <img alt="Scene 2" src="https://github.com/user-attachments/assets/cbd19ee8-1c51-4cb7-b7a9-6528a5aab471" width="48%" />
+</p>
+
+<br />
+
+<p align="center"><b>Scene 3</b> (left) &nbsp;•&nbsp; <b>Scene 4</b> (right)</p>
+<p align="center">
+  <img alt="Scene 3" src="https://github.com/user-attachments/assets/9e45e050-83f9-43ee-9512-9b8649509000" width="48%" />
+  &nbsp;
+  <img alt="Scene 4" src="https://github.com/user-attachments/assets/9b85b168-cceb-4365-81ae-ff72b6a0c9ca" width="48%" />
+</p>
+
+<br />
+
+<p align="center"><b>Scene 5</b> (left) &nbsp;•&nbsp; <b>Scene 6</b> (right)</p>
+<p align="center">
+  <img alt="Scene 5" src="https://github.com/user-attachments/assets/cb971893-4a77-47c7-acea-889a5e6c94b4" width="48%" />
+  &nbsp;
+  <img alt="Scene 6" src="https://github.com/user-attachments/assets/05b46ac1-54b7-428d-a59e-57837410780f" width="48%" />
+</p>
+
+<br />
+
+<p align="center"><b>Scene 7</b></p>
+<p align="center">
+  <img alt="Scene 7" src="https://github.com/user-attachments/assets/d7837ebb-89aa-4141-9a29-a0ff9dec1d55" width="48%" />
+</p>
+
+</details>
 
 ## 🎭 Character Design Concept
 
