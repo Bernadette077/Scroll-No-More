@@ -3,6 +3,8 @@
 A heartwarming and comedic 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
 
 > *"Because sometimes the things that matter most are right in front of us."*
+<img width="1143" height="642" alt="image" src="https://github.com/user-attachments/assets/05b46ac1-54b7-428d-a59e-57837410780f" />
+<img width="1073" height="590" alt="image" src="https://github.com/user-attachments/assets/d44468f2-f23d-49cb-99e7-57fcbe762bad" />
 
 ---
 
@@ -10,7 +12,7 @@ A heartwarming and comedic 3D animated short film created in **Blender** that ex
 * **Full Animation (MP4):** [Watch on YouTube / Google Drive](https://drive.google.com/file/d/14fRCFIb6WYBEgwc4-VkJ8u1HuGEJka8o/view?usp=drive_link)
 * **Blender Source Files (`.blend`):** [Download from Google Drive](YOUR-DRIVE-LINK-HERE)  
   *(Source files and final render are hosted externally due to GitHub's 100 MB file size limit.)*
-
+  
 ---
 
 ## 📖 Introduction
