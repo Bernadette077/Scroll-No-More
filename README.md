@@ -7,7 +7,7 @@ A heartwarming and comedic 3D animated short film created in **Blender** that ex
 ---
 
 ## 🎥 Watch & Download
-* **Full Animation (MP4):** [Watch on YouTube / Google Drive](YOUR-VIDEO-LINK-HERE)
+* **Full Animation (MP4):** [Watch on YouTube / Google Drive](https://drive.google.com/file/d/14fRCFIb6WYBEgwc4-VkJ8u1HuGEJka8o/view?usp=drive_link)
 * **Blender Source Files (`.blend`):** [Download from Google Drive](YOUR-DRIVE-LINK-HERE)  
   *(Source files and final render are hosted externally due to GitHub's 100 MB file size limit.)*
 
