@@ -1,6 +1,6 @@
-# Scroll No More 🎬
+# CPC452 Assignment 1: Scroll No More 
 
-A 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
+A 3D animated short film created in **Blender** that showcase the disconnect between digital addiction and real-world relationships.
 
 
 
