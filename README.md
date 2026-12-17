@@ -9,20 +9,17 @@ https://github.com/user-attachments/assets/4a40db6c-1188-4282-bfee-eb12433ccfbc
 
 ---
 
+## 🎥 Watch
+* **Full Animation (MP4):** [Scroll-No-More-Video](https://drive.google.com/file/d/14fRCFIb6WYBEgwc4-VkJ8u1HuGEJka8o/view?usp=drive_link)
+  
+---
+
 ## 👥 Team Members
 * Shereen Ilyza binti Sheik Mujibu Rahman
 * Bernadette Lee Pei Chen
 * Fatin Najihah binti Halim
 * Nur Syafiqah binti Mohd Yusof
 
-
----
-
-## 🎥 Watch & Download
-* **Full Animation (MP4):** [Watch on YouTube / Google Drive](https://drive.google.com/file/d/14fRCFIb6WYBEgwc4-VkJ8u1HuGEJka8o/view?usp=drive_link)
-* **Blender Source Files (`.blend`):** [Download from Google Drive](YOUR-DRIVE-LINK-HERE)  
-  *(Source files and final render are hosted externally due to GitHub's 100 MB file size limit.)*
-  
 ---
 
 ## 📖 Introduction
