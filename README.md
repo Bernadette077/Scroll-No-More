@@ -1,11 +1,19 @@
 # Scroll No More 🎬
 
-A heartwarming and comedic 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
+A 3D animated short film created in **Blender** that explores the disconnect between digital addiction and real-world relationships.
 
-> *"Because sometimes the things that matter most are right in front of us."*
 
-https://github.com/user-attachments/assets/7346efa4-0754-4bd0-98f8-84824214841c
 
+https://github.com/user-attachments/assets/4a40db6c-1188-4282-bfee-eb12433ccfbc
+
+
+---
+
+## 👥 Team Members
+* Shereen Ilyza binti Sheik Mujibu Rahman
+* Bernadette Lee Pei Chen
+* Fatin Najihah binti Halim
+* Nur Syafiqah binti Mohd Yusof
 
 
 ---
@@ -24,7 +32,7 @@ Inspired by the modern phenomenon of *doomscrolling*, this story uses lightheart
 
 ---
 
-## 🖼️ More Screenshots
+## 🖼️ Scene Preview
 
 <details>
 <summary><b>Click to view more scenes</b></summary>
@@ -93,8 +101,8 @@ Inspired by the modern phenomenon of *doomscrolling*, this story uses lightheart
 ---
 
 ## 🛠️ Tech Stack & Tools
-* **3D Modeling, Rigging & Animation:** Blender
-* **Post-Production:** Video editing & audio compositing
+* **3D Modeling, Rigging & Animation:** Blender 4.0
+* **Post-Production:** Clipchamp & Canva
 
 ---
 
